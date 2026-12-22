@@ -1,5 +1,7 @@
 # HireFast
 
+Built solo over a weekend at the Rotto hackathon in NYC, using the open task and candidate dataset Rotto provided.
+
 Recruiters describe who they need in plain English. An LLM turns the brief into structured filters, Postgres finds and ranks the people, and every filter is shown back as a chip you can edit or remove.
 
 ```bash
